@@ -1,8 +1,8 @@
-# Who gets to change the room? Designing accessible agentic XR with LGIR+S
+# Designing accessible agentic XR with LGIR+S
 
 **Double FW Ltd · Discussion paper · Version 0.1 · 6 December 2026**
 
-A group is reviewing a proposed library entrance in virtual reality. One person wants to understand how a visitor would find the reception desk. Another wants to see the design without the glare and reflections used to make the model look realistic. A third can participate from a laptop but cannot wear the headset. Everyone has access to the model in some form. Who actually gets to change the design?
+A group is reviewing a proposed library entrance in virtual reality. One person wants to understand how a visitor would find the reception desk. Another wants to see the design without the glare and reflections used to make the model look realistic. A third can participate from a laptop but cannot wear the headset. Everyone has access to the model in some form. Who gets to control the design?
 
 That distinction matters. XR can alter the appearance of a space, the way people move through it and the ways they take part together. An agent adds another possibility. A person might ask it to locate an object, explain what has changed, propose a different presentation or carry out a chosen action. The design opportunity is to put those capabilities under the person's control and preserve the aspects of the experience they value. A system that settles every question, moves the viewpoint and decides which details matter can make a task easier while leaving the person with less opportunity to explore.
 
