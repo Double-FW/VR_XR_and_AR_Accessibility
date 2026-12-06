@@ -68,6 +68,7 @@ This repository treats accessibility as a product-system concern, not a final-st
 ## Recommended usage
 
 - Start with `AGENTS.md` for agent-facing rules and project conventions.
+- Use [Applying LGIR+S to XR](Applying_LGIR_S_to_XR_Design_Opportunities_and_Evidence.md) to map agentic design opportunities to the 20 criteria and the handbook's test programme.
 - Use `Inclusive_Design_Guidance_VR_XR_AR.md` for detailed standards, methods, barriers, and tests.
 - Use the handbook as a design and QA reference during:
   - concept and procurement
