@@ -1,0 +1,131 @@
+# barriers.yaml - DRAFT machine-readable barrier catalogue
+# Source: Chapter 4 of Inclusive_Design_Guidance_VR_XR_AR.md. Category numbers are the original BBC numbers (source B01).
+# Responses are proposed design directions, not BBC-proven solutions.
+# Categories overlap and are not diagnostic profiles; do not infer a person's needs from a category.
+catalogue_version: "0.1-draft"
+source: B01
+note: "BBC states 14 barriers but lists 15; this catalogue retains all 15."
+barriers:
+  - id: "1.1"
+    name: "Controller holding"
+    group: motor
+    demand: "Sustaining a grip, location or orientation; recovering a dropped device"
+    responses: ["Supported or mounted input", "Rest positions", "Alternative controls", "Recoverable objects"]
+    tests: [T03, T04, T05]
+  - id: "1.2"
+    name: "Controller orientation"
+    group: motor
+    demand: "Repeated accurate aiming or rotation, including while targets move"
+    responses: ["Adjustable tolerance", "Selection lists", "Axis constraints", "Independent confirmation"]
+    tests: [T05, T06]
+  - id: "1.3"
+    name: "Input press and hold"
+    group: motor
+    demand: "Maintaining pressure, especially while moving"
+    responses: ["Toggle, latch or sequential activation with clear state and cancellation"]
+    tests: [T05, T07]
+  - id: "1.4"
+    name: "Multiple input"
+    group: motor
+    demand: "Simultaneous buttons, multiple controllers or coordinated movements"
+    responses: ["Single-device routes", "Sequential actions", "Assisted manipulation"]
+    tests: [T05, T07]
+  - id: "1.5"
+    name: "Reach and balance"
+    group: motor
+    demand: "Reaching overhead or to the floor, leaning or maintaining balance"
+    responses: ["Bring objects to the person", "Seated routes", "Adjustable workspace", "Retrieval"]
+    tests: [T03, T08]
+  - id: "2.1"
+    name: "Comprehension"
+    group: cognitive
+    demand: "Inferring what is possible, interactive or next"
+    responses: ["Consistent affordances", "Safe practice area", "On-demand action explanations"]
+    tests: [T01, T13]
+  - id: "2.2"
+    name: "Expectation"
+    group: cognitive
+    demand: "Unexpected feedback, body representation or a threatening situation"
+    responses: ["Preview transitions", "Predictable responses", "Meaningful control over exposure"]
+    tests: [T02, T13, T14]
+  - id: "2.3"
+    name: "Way finding"
+    group: cognitive
+    demand: "Discovering a route or achieving precise positioning"
+    responses: ["Named destinations", "Landmarks", "Guidance", "Forgiving arrival zones"]
+    tests: [T09, T10]
+  - id: "2.4"
+    name: "Timing"
+    group: cognitive
+    demand: "Acting before an interaction, narrative or decision expires"
+    responses: ["Adjustable pacing", "Pause", "Replay", "Equivalent untimed routes"]
+    tests: [T07, T13]
+  - id: "2.5"
+    name: "Focus and memory"
+    group: cognitive
+    demand: "Remembering controls and goals, maintaining focus or recovering after distraction"
+    responses: ["Persistent objectives", "Consistent mappings", "Resumable tasks", "Selective prompts"]
+    tests: [T13, T18]
+  - id: "2.6"
+    name: "Sensory"
+    group: cognitive
+    demand: "Intolerable physical contact, sound, brightness, texture or movement"
+    responses: ["Fit options", "Adjustable sensory content", "Easy reduction of stimulation"]
+    tests: [T03, T14, T15]
+  - id: "3.1"
+    name: "Colour contrast"
+    group: low_vision
+    demand: "Separating hands, objects or scene features from changing backgrounds"
+    responses: ["Configurable contrast", "Outlines or backplates, tested across the scene"]
+    tests: [T11]
+  - id: "3.2"
+    name: "Determining direction"
+    group: low_vision
+    demand: "Identifying orientation, including in symmetric environments or after movement"
+    responses: ["Distinctive landmarks", "Orientation queries", "Stable arrival conventions"]
+    tests: [T09, T10]
+  - id: "3.3"
+    name: "Signage"
+    group: low_vision
+    demand: "Discovering and reading signs from the available position and direction"
+    responses: ["Multi-directional signs", "Accessible copies", "Alternatives to visual routing"]
+    tests: [T09, T11]
+  - id: "3.4"
+    name: "Text"
+    group: low_vision
+    demand: "Reading small, moving or short-lived information"
+    responses: ["Resizable stationary presentation", "Persistence", "Replay", "Read-aloud"]
+    tests: [T11, T12]
+
+# Extensions beyond the BBC sample (handbook Chapter 4, "Extend the catalogue"): these are NOT BBC categories.
+extensions_not_in_bbc_sample:
+  - "Absent speech and non-speech audio access"
+  - "Blind interaction and spatial understanding"
+  - "Speech recognition failure"
+  - "Optical fit and binocular differences"
+  - "Pain and fatigue"
+  - "Motion intolerance"
+  - "Headset removal"
+  - "Privacy"
+  - "Inaccessible communication and moderation"
+  - "Installation, authentication and support"
+  - "AR: background visibility, surface detection, anchor drift, camera access, glare, tracking, field-of-view limits, real/virtual hazard confusion"
+  - "Shared XR: interpersonal distance, consent to assistance, social pressure, latency exclusion"
+
+# PROPOSED record template for observed barriers (AGENTS.md lists these fields in prose).
+# Unknown values must be written as "unknown", never inferred.
+barrier_record_template:
+  task: ""
+  intended_outcome: ""
+  device_and_software_version: "unknown"
+  enabled_settings: "unknown"
+  input_method: "unknown"
+  environment: "unknown"
+  relevant_access_needs: "unknown"
+  what_happened: ""            # observable behaviour only, not interpretation
+  support_provided: "none"     # none | participant_chosen | planned_service | unplanned_rescue
+  participant_account: ""
+  proposed_response: ""
+  barrier_category: ""         # e.g. "1.2"; may be several
+  owner: "unknown"
+  test_reference: []

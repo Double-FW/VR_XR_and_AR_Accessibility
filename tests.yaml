@@ -1,0 +1,61 @@
+# tests.yaml - DRAFT machine-readable index of the T01-T24 test programme
+# Source: Chapter 15 of Inclusive_Design_Guidance_VR_XR_AR.md. Procedures and accept criteria stay in the handbook;
+# this index only points to them, to avoid two copies drifting apart.
+#
+# applies_to is PROPOSED by the reviewer (inferred from each test's wording) and must be confirmed by the author.
+# Values: vr_hmd | handheld_ar | headset_ar_mr | video_360 | shared_xr | venue_service
+# "all_xr" means every supported XR format.
+#
+# result vocabulary (PROPOSED, mirrors the LGIR+S evaluation guidance): met | not_met | inconclusive | not_evaluated
+# All tests are PROPOSED acceptance procedures, not an automatic release gate or certification.
+programme_version: "0.1-draft"
+tests:
+  - {id: T01, title: "Entry, setup and onboarding",              anchor: "t01-entry-setup-and-onboarding",                  applies_to: [all_xr, venue_service], barriers: ["2.1"]}
+  - {id: T02, title: "Stop, exit and physical recovery",          anchor: "t02-stop-exit-and-physical-recovery",             applies_to: [all_xr],               barriers: ["2.2"], release_blocking_if_unresolved: true}
+  - {id: T03, title: "Fit, posture and sustained comfort",        anchor: "t03-fit-posture-and-sustained-comfort",           applies_to: [vr_hmd, headset_ar_mr, handheld_ar], barriers: ["1.1", "1.5", "2.6"]}
+  - {id: T04, title: "Physical handling and recovery",            anchor: "t04-physical-handling-and-recovery",              applies_to: [all_xr, venue_service], barriers: ["1.1"]}
+  - {id: T05, title: "Complete alternative input routes",         anchor: "t05-complete-alternative-input-routes",           applies_to: [all_xr],               barriers: ["1.1", "1.2", "1.3", "1.4"]}
+  - {id: T06, title: "Targeting precision and confirmation",      anchor: "t06-targeting-precision-and-confirmation",        applies_to: [all_xr],               barriers: ["1.2"]}
+  - {id: T07, title: "Holding, timing and simultaneous actions",  anchor: "t07-holding-timing-and-simultaneous-actions",     applies_to: [all_xr],               barriers: ["1.3", "1.4", "2.4"]}
+  - {id: T08, title: "Reach, height and balance",                 anchor: "t08-reach-height-and-balance",                    applies_to: [vr_hmd, headset_ar_mr, handheld_ar], barriers: ["1.5"]}
+  - {id: T09, title: "Way finding and return",                    anchor: "t09-way-finding-and-return",                      applies_to: [vr_hmd, headset_ar_mr, handheld_ar], barriers: ["2.3", "3.2", "3.3"]}
+  - {id: T10, title: "Nonvisual world interaction",               anchor: "t10-nonvisual-world-interaction",                 applies_to: [all_xr],               barriers: ["2.3", "3.2"]}
+  - {id: T11, title: "Text, contrast and visual discovery",       anchor: "t11-text-contrast-and-visual-discovery",          applies_to: [all_xr],               barriers: ["3.1", "3.3", "3.4"]}
+  - {id: T12, title: "Captions, audio alternatives and signing",  anchor: "t12-captions-audio-alternatives-and-signing",     applies_to: [all_xr, video_360],    barriers: ["3.4"]}
+  - {id: T13, title: "Understanding, memory and interruption",    anchor: "t13-understanding-memory-and-interruption",       applies_to: [all_xr],               barriers: ["2.1", "2.2", "2.4", "2.5"]}
+  - {id: T14, title: "Sensory settings and transitions",          anchor: "t14-sensory-settings-and-transitions",            applies_to: [all_xr],               barriers: ["2.2", "2.6"], note: "Expert-review hazardous stimuli before any participant exposure"}
+  - {id: T15, title: "Locomotion and motion comfort",             anchor: "t15-locomotion-and-motion-comfort",               applies_to: [vr_hmd, video_360],    barriers: ["2.6"]}
+  - {id: T16, title: "AR visibility and environmental variation", anchor: "t16-ar-visibility-and-environmental-variation",   applies_to: [handheld_ar, headset_ar_mr], barriers: []}
+  - {id: T17, title: "Tracking loss, anchors and permission failure", anchor: "t17-tracking-loss-anchors-and-permission-failure", applies_to: [handheld_ar, headset_ar_mr], barriers: []}
+  - {id: T18, title: "Settings persistence and combined configurations", anchor: "t18-settings-persistence-and-combined-configurations", applies_to: [all_xr], barriers: ["2.5"]}
+  - {id: T19, title: "Performance, endurance and load",           anchor: "t19-performance-endurance-and-load",              applies_to: [all_xr],               barriers: []}
+  - {id: T20, title: "Social participation and protection",       anchor: "t20-social-participation-and-protection",         applies_to: [shared_xr],            barriers: []}
+  - {id: T21, title: "Channel loss and redundancy",               anchor: "t21-channel-loss-and-redundancy",                 applies_to: [all_xr],               barriers: []}
+  - {id: T22, title: "Privacy, assistance and companion control", anchor: "t22-privacy-assistance-and-companion-control",    applies_to: [all_xr, shared_xr],    barriers: []}
+  - {id: T23, title: "Service delivery and support",              anchor: "t23-service-delivery-and-support",                applies_to: [venue_service],        barriers: []}
+  - {id: T24, title: "Comparable outcomes across modes",          anchor: "t24-comparable-outcomes-across-modes",            applies_to: [all_xr],               barriers: []}
+
+handbook_file: "Inclusive_Design_Guidance_VR_XR_AR.md"
+release_blocking_rule: >
+  Chapter 16: block release for unresolved inability to stop or recover safely, misleading safety-critical
+  information, or a known severe failure in an advertised essential route. Do not average an excluded
+  subgroup into an acceptable overall score. Decisions and owners must come from the project, not the agent.
+
+# PROPOSED test-log record (one per test run)
+test_log_template:
+  test_id: ""
+  build: ""
+  device: ""
+  os: ""
+  display_mode: ""
+  input: ""
+  output: ""
+  preferences: ""
+  posture: ""
+  environment: ""
+  role: ""                      # participant | bench_test | expert_review
+  assistance: "none"            # none | participant_chosen | planned_service | unplanned_rescue
+  observations: ""
+  result: "not_evaluated"       # met | not_met | inconclusive | not_evaluated
+  unresolved_issues: []
+  owner: "unknown"

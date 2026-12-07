@@ -1,0 +1,341 @@
+# sources.yaml - DRAFT machine-readable source catalogue
+# Generated from Chapter 18 of Inclusive_Design_Guidance_VR_XR_AR.md (web sources reviewed 28 October 2026).
+# Fields marked PROPOSED are additions for agent use and need owner confirmation.
+# evidence_type vocabulary (PROPOSED) follows the Chapter 1 evidence table:
+#   observed_barrier | evaluated_adaptation | method_material | standard_or_expert_guidance
+#   | platform_documentation | empirical_study
+# volatility (PROPOSED): none = fixed artefact; low/medium/high = how often re-verification is needed.
+catalogue_version: "0.1-draft"
+handbook_source_review_date: "2026-10-28"
+sources:
+  # ---- Supplied research materials (BBC) ----
+  - id: B01
+    title: "Barriers Browser"
+    author: "BBC"
+    kind: supplied_file            # Word document; canonical page below
+    url: "https://www.bbc.co.uk/accessibility/forproducts/xr/barriers"
+    evidence_type: observed_barrier
+    volatility: none
+    limitations:
+      - "About 1,700 observations from over 100 participants; observations are not prevalence estimates"
+      - "Concentrated on VR and 360-degree video; no equivalent AR evaluation detail"
+      - "Insufficient blind, Deaf and hard-of-hearing data for analysis"
+      - "States 14 barriers but lists 15 (5 motor, 6 cognitive, 4 low vision); handbook keeps all 15"
+  - id: B02
+    title: "Cognitive Barriers Deep Dive"
+    author: "Jamie Knight and BBC Accessibility"
+    kind: supplied_file
+    file: "cognitive-barriers-presentation.pdf"
+    pages: 67
+    url: null                      # TODO: add canonical URL or archived copy + sha256
+    evidence_type: observed_barrier
+    volatility: none
+    used_for: "Observations, cognitive categories, environmental and facilitation adaptations"
+  - id: B03
+    title: "Motor Barriers Deep Dive"
+    author: "Jamie Knight and BBC Accessibility"
+    kind: supplied_file
+    file: "motor-barrier-presentation.pdf"
+    pages: 88
+    url: null
+    evidence_type: observed_barrier
+    volatility: none
+    used_for: "Motor categories and exploratory control schemes"
+  - id: B04
+    title: "Switch Based Navigation in Virtual Reality Environments"
+    author: "BBC UX and Design Accessibility"
+    kind: supplied_file
+    file: "switch-access.pdf"
+    pages: 13
+    url: null
+    evidence_type: evaluated_adaptation
+    volatility: none
+    limitations:
+      - "Exploratory hardware and software mappings (especially pp 6-12)"
+      - "No single preferred scheme established"
+  - id: B05
+    title: "Visual Impairment Barriers and Solutions"
+    author: "BBC UX and Design Accessibility"
+    date: "2020-02"
+    kind: supplied_file
+    file: "low-vision-adaptions.pdf"
+    pages: 13
+    url: null
+    evidence_type: evaluated_adaptation
+    volatility: none
+    limitations:
+      - "Exploratory findings; participant denominators inconsistent (ten in introduction, six in several findings)"
+      - "Contains unfinished and duplicated material; do not convert to success rates"
+  - id: B06
+    title: "User Testing in VR Quickstart Guide"
+    author: "Jamie Knight and Oli with BBC Accessibility"
+    kind: supplied_file
+    file: "how-to-guide.pdf"
+    pages: 68
+    url: null
+    evidence_type: method_material
+    volatility: none
+    limitations:
+      - "Historical equipment details require reassessment"
+  - id: B07
+    title: "VR Performance Analysis and Tools"
+    author: "BBC UX and Design Accessibility"
+    date: "2019-12"
+    kind: supplied_file
+    file: "performance-testing.pdf"
+    pages: 8
+    url: null
+    evidence_type: method_material
+    volatility: none
+    limitations:
+      - "Rig did not exercise all rotational axes"
+      - "Historical frame-rate comfort claim must not be used as a universal rule"
+  - id: B08
+    title: "Health and Safety Notes"
+    author: "BBC research materials"
+    kind: supplied_file
+    file: "health-safety-notice.pdf"
+    pages: 1
+    url: null
+    evidence_type: method_material
+    volatility: none
+    limitations:
+      - "Historical HTC Vive study screening notice; not a universal exclusion policy"
+  - id: B09
+    title: "VR Accessibility Session Flow"
+    author: "BBC"
+    kind: supplied_file
+    file: "session-flow-poster.pdf"
+    pages: 1
+    url: null
+    evidence_type: method_material
+    volatility: none
+  - id: B10
+    title: "Virtual Reality Accessibility Research"
+    author: "BBC Design and Engineering Accessibility"
+    kind: supplied_file
+    file: "session-poster.pdf"
+    pages: 1
+    url: null
+    evidence_type: method_material
+    volatility: none
+  - id: B11
+    title: "VR Feedback Form"
+    author: "BBC research materials"
+    kind: supplied_file
+    file: "feedback-form.pdf"
+    pages: 9
+    url: null
+    evidence_type: method_material
+    volatility: none
+  - id: B12
+    title: "BBC AAD 2019 VR Barriers Research overview"
+    author: "Jamie Knight and BBC Accessibility"
+    kind: supplied_file
+    file: "vr-overview.pdf"
+    pages: 45
+    url: null
+    evidence_type: observed_barrier
+    volatility: none
+    limitations:
+      - "Interim participant and barrier counts must not be pooled with later results"
+
+  # ---- Standards, principles and platform guidance ----
+  - id: W01
+    title: "XR Accessibility User Requirements"
+    author: "W3C Accessible Platform Architectures Working Group"
+    date: "2021-08-25"
+    kind: web
+    url: "https://www.w3.org/TR/xaur/"
+    evidence_type: standard_or_expert_guidance
+    volatility: low
+    limitations: ["Working Group Note; not a conformance standard or baseline requirements"]
+  - id: W02
+    title: "Introduction to XR Accessibility"
+    author: "Joe Lamyman for TetraLogical"
+    date: "2024-09-11"
+    kind: web
+    url: "https://tetralogical.com/blog/2024/09/11/introduction-to-xr-accessibility/"
+    evidence_type: standard_or_expert_guidance
+    volatility: low
+  - id: W03
+    title: "Introducing the Accessibility VRCs"
+    author: "Oculus VR for Meta"
+    date: "2020-11-11"
+    kind: web
+    url: "https://developers.meta.com/vr/blog/introducing-the-accessibility-vrcs/"
+    evidence_type: platform_documentation
+    volatility: high
+    limitations: ["Historical announcement; not evidence of current store requirements"]
+  - id: W04
+    title: "Get started with accessibility features on Apple Vision Pro"
+    author: "Apple"
+    kind: web
+    url: "https://support.apple.com/en-gb/guide/apple-vision-pro/tan426c48bdc/visionos"
+    evidence_type: platform_documentation
+    volatility: high
+    limitations: ["Living guide; verify behaviour on the deployed OS and app"]
+  - id: W05
+    title: "XR Accessibility for people with seeing disabilities"
+    author: "Joe Lamyman for TetraLogical"
+    date: "2024-09-19"
+    kind: web
+    url: "https://tetralogical.com/blog/2024/09/19/xr-accessibility-for-people-with-seeing-disabilities/"
+    evidence_type: standard_or_expert_guidance
+    volatility: low
+  - id: W06
+    title: "XR Accessibility for people with hearing disabilities"
+    author: "Joe Lamyman for TetraLogical"
+    date: "2024-10-01"
+    kind: web
+    url: "https://tetralogical.com/blog/2024/10/01/xr-accessibility-for-people-with-hearing-disabilities/"
+    evidence_type: standard_or_expert_guidance
+    volatility: low
+  - id: W07
+    title: "XR Accessibility for people with moving disabilities"
+    author: "Joe Lamyman for TetraLogical"
+    date: "2024-12-09"
+    kind: web
+    url: "https://tetralogical.com/blog/2024/12/09/xr-accessibility-for-people-with-moving-disabilities/"
+    evidence_type: standard_or_expert_guidance
+    volatility: low
+  - id: W08
+    title: "XR Accessibility for people with thinking disabilities"
+    author: "Joe Lamyman for TetraLogical"
+    date: "2024-09-26"
+    kind: web
+    url: "https://tetralogical.com/blog/2024/09/26/xr-accessibility-for-people-with-thinking-disabilities/"
+    evidence_type: standard_or_expert_guidance
+    volatility: low
+  - id: W09
+    title: "Accessibility"
+    author: "Meta Horizon OS Developers"
+    kind: web
+    url: "https://developers.meta.com/vr/design/accessibility/"
+    evidence_type: platform_documentation
+    volatility: high
+    limitations: ["Examples are platform guidance, not universal thresholds"]
+  - id: W10
+    title: "Immersive experiences"
+    author: "Apple Developer, Human Interface Guidelines"
+    kind: web
+    url: "https://developer.apple.com/design/human-interface-guidelines/immersive-experiences/"
+    evidence_type: platform_documentation
+    volatility: high
+  - id: W11
+    title: "How to use your Apple Vision Pro safely"
+    author: "Apple"
+    kind: web
+    url: "https://support.apple.com/en-gb/118507"
+    evidence_type: platform_documentation
+    volatility: high
+    limitations: ["Product-specific; not a clinical screening protocol for all XR"]
+  - id: W12
+    title: "About visual discomfort with Apple Vision Pro"
+    author: "Apple"
+    kind: web
+    url: "https://support.apple.com/en-gb/118476"
+    evidence_type: platform_documentation
+    volatility: high
+  - id: W13
+    title: "If you experience motion sickness while using Apple Vision Pro"
+    author: "Apple"
+    kind: web
+    url: "https://support.apple.com/en-gb/118497"
+    evidence_type: platform_documentation
+    volatility: high
+  - id: W14
+    title: "Augmented reality"
+    author: "Apple Developer, Human Interface Guidelines"
+    kind: web
+    url: "https://developer.apple.com/design/human-interface-guidelines/augmented-reality"
+    evidence_type: platform_documentation
+    volatility: high
+  - id: W15
+    title: "Missed frames and frame recovery"
+    author: "Meta Horizon OS Developers"
+    date: "2026-03-09"
+    kind: web
+    url: "https://developers.meta.com/vr/documentation/unity/os-missed-frames/"
+    evidence_type: platform_documentation
+    volatility: high
+    limitations: ["Used for frame-budget examples only; not a universal comfort claim"]
+  - id: W16
+    title: "Web Content Accessibility Guidelines 2.2"
+    author: "W3C"
+    date: "2024-12-12"            # edition date of the Recommendation
+    kind: web
+    url: "https://www.w3.org/TR/WCAG22/"
+    evidence_type: standard_or_expert_guidance
+    volatility: low
+    limitations: ["Relevant criteria 1.4.3 and 1.4.11; does not establish headset fit, motion tolerance or 3D task access"]
+  - id: W17
+    title: "Inclusive Design Principles"
+    author: "Henny Swan, Ian Pouncey, Heydon Pickering, Leonie Watson"
+    kind: web
+    url: "https://inclusivedesignprinciples.info/"
+    evidence_type: standard_or_expert_guidance
+    volatility: low
+
+  # ---- Supplementary empirical research ----
+  - id: E01
+    title: "Determining the effects of AR/VR HMD design parameters (mass and inertia) on cervical spine joint torques"
+    kind: paper
+    url: "https://pubmed.ncbi.nlm.nih.gov/38071785/"
+    identifiers: {pmid: "38071785"}
+    evidence_type: empirical_study
+    volatility: none
+    limitations: ["20 young adults; does not establish a universal safety limit"]
+  - id: E02
+    title: "SeeingVR: A Set of Tools to Make Virtual Reality More Accessible to People with Low Vision"
+    author: "Yuhang Zhao and colleagues"
+    date: "2019"
+    venue: "ACM CHI 2019"
+    kind: paper
+    url: "https://www.microsoft.com/en-us/research/publication/seeingvr-a-set-of-tools-to-make-virtual-reality-more-accessible-to-people-with-low-vision-2/"
+    identifiers: {doi: "10.1145/3290605.3300341"}
+    evidence_type: empirical_study
+    volatility: none
+    limitations: ["11 low-vision participants; research toolkit, not a current commercial support guarantee"]
+  - id: E03
+    title: "Exploring Subtitle Behaviour for 360 Degree Video"
+    author: "Andy Brown and colleagues, BBC Research and Development"
+    date: "2018-04-30"
+    venue: "White Paper WHP 330"
+    kind: paper
+    url: "https://downloads.bbc.co.uk/rd/pubs/whp/whp-pdf-files/WHP330.pdf"
+    evidence_type: empirical_study
+    volatility: none
+    limitations: ["Four subtitle behaviours; head-up best under study conditions; longer content open"]
+  - id: E04
+    title: "Bringing virtual reality to people who are blind with an immersive sensory based system"
+    author: "Microsoft Research"
+    date: "2020"
+    venue: "Blog account of CHI 2020 paper 'Virtual Reality Without Vision'"
+    kind: web
+    url: "https://www.microsoft.com/en-us/research/blog/bringing-virtual-reality-to-people-who-are-blind-with-an-immersive-sensory-based-system/"
+    evidence_type: empirical_study
+    volatility: none
+    limitations: ["Seven of eight participants completed the prototype navigation task; feasibility only"]
+  - id: E05
+    title: "Virtual reality sickness questionnaire (VRSQ): Motion sickness measurement index in a virtual reality environment"
+    author: "Hyun K Kim, Jaehyun Park, Yeongcheol Choi, Mungyeong Choe"
+    date: "2018"
+    venue: "Applied Ergonomics 69, pp 66-73"
+    kind: paper
+    url: "https://pubmed.ncbi.nlm.nih.gov/29477332/"
+    identifiers: {doi: "10.1016/j.apergo.2017.12.016"}
+    evidence_type: empirical_study
+    volatility: none
+    limitations: ["Developed with 24 users; not a universal safety threshold"]
+  - id: E06
+    title: "Vergence-accommodation conflicts hinder visual performance and cause visual fatigue"
+    author: "David M Hoffman, Ahna R Girshick, Kurt Akeley, Martin S Banks"
+    date: "2008"
+    venue: "Journal of Vision 8(3)"
+    kind: paper
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2879326/"
+    identifiers: {doi: "10.1167/8.3.33"}
+    evidence_type: empirical_study
+    volatility: none
+    limitations: ["Controlled stereoscopic-display experiments; not a universal headset-depth specification"]
