@@ -19,6 +19,48 @@ Follow applicable system and platform policies first, then the user's task and c
 
 When citing the handbook, use available chapter, test, or source identifiers accurately. Do not invent citations or imply that a recommendation is a proven finding. Verify time-sensitive platform details against current authoritative documentation when the task depends on them; otherwise state that they have not been verified.
 
+## Task routing
+
+Read only what the task needs. Chapter and test identifiers refer to `Inclusive_Design_Guidance_VR_XR_AR.md`.
+Machine-readable indexes: `sources.yaml` (B/W/E sources), `barriers.yaml` (BBC categories 1.1-3.4), `tests.yaml` (T01-T24).
+
+| If the task is about... | Read | Tests to consider |
+|---|---|---|
+| Scoping, evidence strength, what can be claimed | Ch 1, Ch 18 (`sources.yaml`) | - |
+| Principles, comparable outcomes, trade-offs | Ch 2, Ch 12 | T21, T24 |
+| Planning research or recruiting disabled participants | Ch 3, Ch 16 | - |
+| Recording or triaging an observed barrier | Ch 4 (`barriers.yaml`) | per barrier |
+| Headset, controllers, mounts, fit, duration | Ch 5 | T03, T04, T08 |
+| Input routes, targeting, holding, timing | Ch 6 | T05, T06, T07 |
+| Locomotion, orientation, motion comfort | Ch 7 | T09, T15, T02 |
+| Contrast, text, magnification, blind or low-vision access | Ch 8 | T10, T11 |
+| Audio, captions, sign language, social safety | Ch 9 | T12, T20 |
+| Cognition, learning, sensory control, onboarding | Ch 10 | T01, T13, T14 |
+| AR or mixed reality (surfaces, tracking, anchors, public space) | Ch 11 | T16, T17 |
+| Architecture, settings, companion devices, privacy, venues | Ch 13 | T18, T22, T23 |
+| Frame rate, thermal behaviour, degraded conditions | Ch 14 | T19 |
+| Release readiness, safe sessions, evidence by stage | Ch 16, Ch 15 | all applicable |
+| Agentic features in XR (assistants, guides, delegated actions) | `Applying_LGIR_S_to_XR_Design_Opportunities_and_Evidence.md` | per its crosswalk |
+
+## Intake questions (ask before recommending tests; mark unanswered items "unknown")
+
+1. Format: head-mounted VR, 360-degree video, headset AR/MR, handheld AR, or shared XR?
+2. Essential tasks and the value the experience is meant to deliver?
+3. Supported inputs, outputs and devices (with versions)?
+4. Intended audience and access routes already claimed (advertised independent tasks)?
+5. Session length, venue or home use, solo or shared?
+6. What evidence already exists (bench tests, sessions with disabled participants), and what was only proposed?
+
+## Evidence labels for every substantive claim
+
+Use one of: `observed_barrier`, `evaluated_adaptation`, `method_material`, `standard_or_expert_guidance`,
+`platform_documentation`, `empirical_study`, `handbook_synthesis`, `project_assumption`, `unknown`.
+Re-verify any source marked `volatility: high` in `sources.yaml` against current documentation before relying on it.
+
+## Result vocabulary
+
+Report each test as `met`, `not_met`, `inconclusive` or `not_evaluated`. A proposed test that was not run is `not_evaluated`.
+
 ## Agent authority and limits
 
 - Agents MAY analyze repository content and prepare recommendations, drafts, plans, or changes within the user's request.
@@ -95,3 +137,5 @@ Adapt the format to the user's request. Do not force a report template on simple
 ## Core reminder
 
 Treat accessibility as a product requirement and preserve user agency, recovery, and comparable value. Ground recommendations in the handbook and available evidence, state what remains unknown, and never imply authority, testing, or enforcement that does not exist.
+
+
