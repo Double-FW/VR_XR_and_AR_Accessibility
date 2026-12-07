@@ -106,8 +106,6 @@ This repository provides a structured, evidence-informed foundation for inclusiv
 
 ## Sources
 
-Sources:
-
 - [BBC XR Barriers Research](https://www.bbc.co.uk/accessibility/forproducts/xr/)
 - [W3C XR Accessibility User Requirements](https://www.w3.org/TR/2021/NOTE-xaur-20210825/)
 - [RNIB: two XR toolkits](https://www.rnib.org.uk/professionals/research-and-data/reports-and-insight/exploring-accessibility-in-xr-two-toolkits-to-support-universal-design-in-gaming-and-cultural-experiences/?googsrc=ai-uk)
