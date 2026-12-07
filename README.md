@@ -47,6 +47,10 @@ This is the primary handbook document in the repository. It contains the detaile
 - worked example of an inclusive experience
 - sources and evidence notes
 
+### [Who gets to change the room? Designing accessible agentic XR with LGIR+S](Who_Gets_to_Change_the_Room_LGIR_S_XR.md)
+
+Discussion paper on how people can explore, adapt and participate in XR with optional agent assistance. It includes six design hypotheses and a worked evaluation of a shared virtual space.
+
 ### LICENSE
 
 The repository is distributed under the MIT License.
@@ -96,6 +100,7 @@ The repository supports work in:
 .
 ├── AGENTS.md
 ├── Inclusive_Design_Guidance_VR_XR_AR.md
+├── Who_Gets_to_Change_the_Room_LGIR_S_XR.md
 ├── LICENSE
 └── README.md
 ```
