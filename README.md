@@ -104,6 +104,14 @@ The repository supports work in:
 
 This repository provides a structured, evidence-informed foundation for inclusive VR, XR, and AR work. It combines practical principles, barrier catalogues, design techniques, and acceptance testing into a single resource for both human teams and AI agents.
 
+## Sources
+
+Sources:
+
+[BBC XR Barriers Research](https://www.bbc.co.uk/accessibility/forproducts/xr/)
+[W3C XR Accessibility User Requirements](https://www.w3.org/TR/2021/NOTE-xaur-20210825/)
+[RNIB: two XR toolkits](https://www.rnib.org.uk/professionals/research-and-data/reports-and-insight/exploring-accessibility-in-xr-two-toolkits-to-support-universal-design-in-gaming-and-cultural-experiences/?googsrc=ai-uk)
+
 ## About the author
 
 Gareth Ford Williams is a senior leader in accessibility and inclusive design and co-founder of Double FW Ltd. His work spans accessibility, UX, technical standards, assistive technology and inclusive media. At the BBC, he led accessibility and UX work and chaired standards governance, translating research and policy into practical guidance.
