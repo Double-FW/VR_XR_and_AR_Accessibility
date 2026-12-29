@@ -1,5 +1,7 @@
 # AGENTS.md
 
+Use the [human-readable catalogue](navigation/Human_Readable_Catalogue.md) to locate owning guidance and evidence routes. It is a navigation aid, not independent evidence or a record of executed tests; use the canonical sources at the same revision. It is outside the curated dataset export.
+
 ## Purpose and scope
 
 This file governs AI and human agents working in this repository. It has two related but distinct roles:

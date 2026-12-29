@@ -1,5 +1,7 @@
 # VR_XR_and_AR_Accessibility
 
+Use the [human-readable catalogue](navigation/Human_Readable_Catalogue.md) to locate owning guidance and evidence routes. It is a navigation aid, not independent evidence or a record of executed tests; use the canonical sources at the same revision. It is outside the curated dataset export.
+
 Principles, approaches and methodologies for virtual, augmented and cross-reality experiences.
 
 ## Overview
