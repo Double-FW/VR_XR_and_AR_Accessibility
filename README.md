@@ -85,6 +85,9 @@ The YAML files provide machine-readable sources, barriers, and tests. The direct
 
 Gareth Ford Williams is a senior leader in accessibility and inclusive design and co-founder of Double FW Ltd. His work spans accessibility, UX, technical standards, assistive technology, and inclusive media. At the BBC, he led accessibility and UX work and chaired standards governance, translating research and policy into practical guidance.
 
+A special mention should go to Jamie Knight, a British web developer, public speaker, and accessibility specialist widely recognized for his advocacy in digital inclusion and neurodiversity, including his work at the BBC. An autistic self-advocate, he frequently shares practical insights on building accessible technology and inclusive workplaces while accompanied by his well-known plush companion, Lion. Through his writing, talks, and consultancy, he continues to help organizations design more user-friendly experiences for everyone. His XR Barriers research was key resource in the development of this repo. https://www.bbc.co.uk/accessibility/forproducts/xr 
+
+
 ## About Double FW Ltd
 
 Double FW Ltd is a UK accessibility and inclusive design consultancy. It helps organisations build accessibility into strategy, governance, brands, products, content, and services. Its public repositories provide practical guidance for people and AI-assisted workflows.
